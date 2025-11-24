@@ -1,0 +1,41 @@
+Scenario,Model,Accuracy,Run
+1-Shot,Meta-Learner,0.5,1
+1-Shot,Meta-Learner,0.7,2
+1-Shot,Meta-Learner,0.55,3
+1-Shot,Meta-Learner,0.6166666666666667,4
+1-Shot,Meta-Learner,0.5,5
+1-Shot,Meta-Learner,0.55,6
+1-Shot,Meta-Learner,0.45,7
+1-Shot,Meta-Learner,0.5833333333333334,8
+1-Shot,Meta-Learner,0.5833333333333334,9
+1-Shot,Meta-Learner,0.5166666666666667,10
+1-Shot,BERT Baseline,0.25,1
+1-Shot,BERT Baseline,0.48333333333333334,2
+1-Shot,BERT Baseline,0.36666666666666664,3
+1-Shot,BERT Baseline,0.2833333333333333,4
+1-Shot,BERT Baseline,0.38333333333333336,5
+1-Shot,BERT Baseline,0.4166666666666667,6
+1-Shot,BERT Baseline,0.3,7
+1-Shot,BERT Baseline,0.43333333333333335,8
+1-Shot,BERT Baseline,0.3333333333333333,9
+1-Shot,BERT Baseline,0.35,10
+5-Shot,Meta-Learner,0.8166666666666667,1
+5-Shot,Meta-Learner,0.75,2
+5-Shot,Meta-Learner,0.8333333333333334,3
+5-Shot,Meta-Learner,0.8,4
+5-Shot,Meta-Learner,0.6666666666666666,5
+5-Shot,Meta-Learner,0.7333333333333333,6
+5-Shot,Meta-Learner,0.8,7
+5-Shot,Meta-Learner,0.7666666666666667,8
+5-Shot,Meta-Learner,0.8,9
+5-Shot,Meta-Learner,0.8,10
+5-Shot,BERT Baseline,0.38333333333333336,1
+5-Shot,BERT Baseline,0.38333333333333336,2
+5-Shot,BERT Baseline,0.43333333333333335,3
+5-Shot,BERT Baseline,0.48333333333333334,4
+5-Shot,BERT Baseline,0.4,5
+5-Shot,BERT Baseline,0.38333333333333336,6
+5-Shot,BERT Baseline,0.45,7
+5-Shot,BERT Baseline,0.5166666666666667,8
+5-Shot,BERT Baseline,0.45,9
+5-Shot,BERT Baseline,0.38333333333333336,10
